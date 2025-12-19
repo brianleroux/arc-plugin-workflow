@@ -3,13 +3,12 @@ myapp
 
 @aws
 profile sanity
-
-@http
-get /
-post /
+runtime nodejs24.x
 
 @plugins
 workflow
 
 @workflows
 basic
+  timeout 900
+  retains 14

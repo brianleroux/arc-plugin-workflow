@@ -1,7 +1,8 @@
 {
   "scripts": {
     "dryrun": "arc-deploy --dry-run",
-    "deploy": "arc-deploy"
+    "deploy": "arc-deploy",
+    "destroy": "arc-destroy -f --app myapp"
   },
   "dependencies": {
     "@architect/architect": "^12.0.0"
