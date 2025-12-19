@@ -1,0 +1,9 @@
+{
+  "scripts": {
+    "dryrun": "arc-deploy --dry-run",
+    "deploy": "arc-deploy"
+  },
+  "dependencies": {
+    "@architect/architect": "^12.0.0"
+  }
+}
